@@ -14,4 +14,4 @@ I like building deep learning systems end to end: from raw data to a model that 
 Python · PyTorch · scikit-learn · OpenCV · Hugging Face · pandas · Git
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/waleed-al-zahrani-9b32573a0) · [walid.khalid1425@gmail.com](mailto:walid.khalid1425@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/waleed-k-alzahrani) · [walid.khalid1425@gmail.com](mailto:walid.khalid1425@gmail.com)
